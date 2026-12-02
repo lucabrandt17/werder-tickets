@@ -96,9 +96,9 @@
     "id": "freikarten-start|heim|FSV Mainz 05|2026/27",
     "title": "🎟️ Freikarten aktive Mitglieder startet: Heim vs FSV Mainz 05",
     "start": {
-      "d": 25,
-      "mo": 1,
-      "y": 2027,
+      "d": 7,
+      "mo": 12,
+      "y": 2026,
       "h": 10,
       "mi": 30
     },
@@ -107,7 +107,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 25.01.2027, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "freikarten-ende|heim|FSV Mainz 05|2026/27": {
     "venue": "heim",
@@ -129,7 +129,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Freikarten aktive Mitglieder endet voraussichtlich am 17.02.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 25.01.2027, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Die Freikarten aktive Mitglieder endet voraussichtlich am 17.02.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-start|heim|Hamburger SV|2026/27": {
     "venue": "heim",
@@ -1207,7 +1207,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Auswärtsspiel: FC Schalke 04\nSpieltermin: 14.01.2027, Do. 20.30 Uhr\nBestellphase: 16.-23.11.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase beendet\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Auswärtsspiel: FC Schalke 04\nSpieltermin: 14.01.2027, Do. 20.30 Uhr\nBestellphase: 16.-23.11.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-ende|auswaerts|FC Schalke 04|2026/27": {
     "venue": "auswaerts",
@@ -1229,7 +1229,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 23.11.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: FC Schalke 04\nSpieltermin: 14.01.2027, Do. 20.30 Uhr\nBestellphase: 16.-23.11.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase beendet\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 23.11.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: FC Schalke 04\nSpieltermin: 14.01.2027, Do. 20.30 Uhr\nBestellphase: 16.-23.11.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-start|heim|FC Augsburg|2026/27": {
     "venue": "heim",
