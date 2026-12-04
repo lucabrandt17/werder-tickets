@@ -1231,6 +1231,50 @@
     ],
     "description": "Die Bestellphase endet voraussichtlich am 23.11.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: FC Schalke 04\nSpieltermin: 14.01.2027, Do. 20.30 Uhr\nBestellphase: 16.-23.11.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
+  "fristen-start|auswaerts|RB Leipzig|2026/27": {
+    "venue": "auswaerts",
+    "opponent": "RB Leipzig",
+    "season": "2026/27",
+    "url": "https://www.werder.de/tickets/maenner/auswaertsspiele",
+    "kind": "fristen",
+    "id": "fristen-start|auswaerts|RB Leipzig|2026/27",
+    "title": "🎟️ Bestellphase startet: Auswärts vs RB Leipzig",
+    "start": {
+      "d": 7,
+      "mo": 12,
+      "y": 2026,
+      "h": 10,
+      "mi": 30
+    },
+    "durationMin": 30,
+    "alarms": [
+      "-P1D",
+      "-PT15M"
+    ],
+    "description": "Auswärtsspiel: RB Leipzig\nSpieltermin: 29.-31.01.27\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+  },
+  "fristen-ende|auswaerts|RB Leipzig|2026/27": {
+    "venue": "auswaerts",
+    "opponent": "RB Leipzig",
+    "season": "2026/27",
+    "url": "https://www.werder.de/tickets/maenner/auswaertsspiele",
+    "kind": "fristen",
+    "id": "fristen-ende|auswaerts|RB Leipzig|2026/27",
+    "title": "⏰ Letzte Chance: Bestellphase Auswärts vs RB Leipzig",
+    "start": {
+      "d": 14,
+      "mo": 12,
+      "y": 2026,
+      "h": 9,
+      "mi": 30
+    },
+    "durationMin": 60,
+    "alarms": [
+      "-P1D",
+      "-PT1H"
+    ],
+    "description": "Die Bestellphase endet voraussichtlich am 14.12.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: RB Leipzig\nSpieltermin: 29.-31.01.27\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+  },
   "fristen-start|heim|FC Augsburg|2026/27": {
     "venue": "heim",
     "opponent": "FC Augsburg",
