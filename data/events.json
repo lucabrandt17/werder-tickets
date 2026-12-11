@@ -63,29 +63,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: SC Freiburg\nSpieltermin: 22. - 24.01.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 11.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
-  },
-  "freikarten-ende|heim|SC Freiburg|2026/27": {
-    "venue": "heim",
-    "opponent": "SC Freiburg",
-    "season": "2026/27",
-    "url": "https://www.werder.de/tickets/maenner/heimspiele",
-    "kind": "freikarten",
-    "id": "freikarten-ende|heim|SC Freiburg|2026/27",
-    "title": "⏰ Letzte Chance: Freikarten aktive Mitglieder Heim vs SC Freiburg",
-    "start": {
-      "d": 11,
-      "mo": 1,
-      "y": 2027,
-      "h": 9,
-      "mi": 30
-    },
-    "durationMin": 60,
-    "alarms": [
-      "-P1D",
-      "-PT1H"
-    ],
-    "description": "Die Freikarten aktive Mitglieder endet voraussichtlich am 11.01.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: SC Freiburg\nSpieltermin: 22. - 24.01.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 11.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: SC Freiburg\nSpieltermin: 22. - 24.01.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 11.01.2027, 10:30 Uhr\nHinweis: Bestellannahme wegen hoher Nachfrage vorzeitig beendet.\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "freikarten-start|heim|FSV Mainz 05|2026/27": {
     "venue": "heim",
@@ -107,29 +85,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
-  },
-  "freikarten-ende|heim|FSV Mainz 05|2026/27": {
-    "venue": "heim",
-    "opponent": "FSV Mainz 05",
-    "season": "2026/27",
-    "url": "https://www.werder.de/tickets/maenner/heimspiele",
-    "kind": "freikarten",
-    "id": "freikarten-ende|heim|FSV Mainz 05|2026/27",
-    "title": "⏰ Letzte Chance: Freikarten aktive Mitglieder Heim vs FSV Mainz 05",
-    "start": {
-      "d": 17,
-      "mo": 2,
-      "y": 2027,
-      "h": 9,
-      "mi": 30
-    },
-    "durationMin": 60,
-    "alarms": [
-      "-P1D",
-      "-PT1H"
-    ],
-    "description": "Die Freikarten aktive Mitglieder endet voraussichtlich am 17.02.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: FSV Mainz 05\nSpieltermin: 02. - 04.03.2027\nFreikarten aktive Mitglieder: 07.12.2026, 10:30 Uhr - max. 17.02.2027, 10:30 Uhr\nHinweis: Bestellannahme wegen hoher Nachfrage vorzeitig beendet.\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-start|heim|Hamburger SV|2026/27": {
     "venue": "heim",
@@ -371,7 +327,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: Sport-Club Freiburg\nSpieltermin: 22.01.2027, 20:30 Uhr\nBestellphase: 30.11.-07.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase abgeschlossen.\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: Sport-Club Freiburg\nSpieltermin: 22.01.2027, 20:30 Uhr\nBestellphase: 30.11.-07.12.2026, 10:30 Uhr\nBearbeitungsstand: in Bearbeitung\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-ende|heim|Sport-Club Freiburg|2026/27": {
     "venue": "heim",
@@ -393,7 +349,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 07.12.2026, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: Sport-Club Freiburg\nSpieltermin: 22.01.2027, 20:30 Uhr\nBestellphase: 30.11.-07.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase abgeschlossen.\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 07.12.2026, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: Sport-Club Freiburg\nSpieltermin: 22.01.2027, 20:30 Uhr\nBestellphase: 30.11.-07.12.2026, 10:30 Uhr\nBearbeitungsstand: in Bearbeitung\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-start|heim|FC Köln|2026/27": {
     "venue": "heim",
