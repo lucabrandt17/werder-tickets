@@ -747,6 +747,28 @@
     ],
     "description": "Heimspiel: 1. FC Union Berlin\nBearbeitungsstand: Bearbeitung abgeschlossen\nInfo: Restkartenverkauf startet voraussichtlich am 27.11.2026 13:30 Uhr Auf der Suche nach einem Parkplatz? Buche hier!\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
+  "restkarten|heim|SV Elversberg|2026/27": {
+    "venue": "heim",
+    "opponent": "SV Elversberg",
+    "season": "2026/27",
+    "url": "https://www.werder.de/tickets/maenner/heimspiele",
+    "kind": "restkarten",
+    "id": "restkarten|heim|SV Elversberg|2026/27",
+    "title": "🎫 Restkarten: Heim vs SV Elversberg",
+    "start": {
+      "d": 17,
+      "mo": 12,
+      "y": 2026,
+      "h": 15,
+      "mi": 30
+    },
+    "durationMin": 30,
+    "alarms": [
+      "-PT1H",
+      "-PT5M"
+    ],
+    "description": "Heimspiel: SV Elversberg\nBearbeitungsstand: in Bearbeitung\nInfo: Restkartenverkauf startet voraussichtlich am 17.12.2026 15:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+  },
   "fristen-start|auswaerts|LSK Hansa (DFB-Pokal)|2026/27": {
     "venue": "auswaerts",
     "opponent": "LSK Hansa (DFB-Pokal)",
