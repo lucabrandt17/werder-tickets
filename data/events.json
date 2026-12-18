@@ -371,7 +371,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: FC Köln\nSpieltermin: 05.-07.02.2027\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: FC Köln\nSpieltermin: 05.02.2027, Fr. 20:30 Uhr\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-ende|heim|FC Köln|2026/27": {
     "venue": "heim",
@@ -393,7 +393,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 21.12.2026, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: FC Köln\nSpieltermin: 05.-07.02.2027\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 21.12.2026, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: FC Köln\nSpieltermin: 05.02.2027, Fr. 20:30 Uhr\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-start|heim|Borussia Dortmund|2026/27": {
     "venue": "heim",
@@ -415,7 +415,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Heimspiel: Borussia Dortmund\nSpieltermin: 19.-21.02.2027\nBestellphase: 11.-18.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Heimspiel: Borussia Dortmund\nSpieltermin: 20.02.2027, Sa. 15:30 Uhr\nBestellphase: 11.-18.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-ende|heim|Borussia Dortmund|2026/27": {
     "venue": "heim",
@@ -437,7 +437,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 18.01.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: Borussia Dortmund\nSpieltermin: 19.-21.02.2027\nBestellphase: 11.-18.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 18.01.2027, 10:30 Uhr – lieber vorher bestellen!\nHeimspiel: Borussia Dortmund\nSpieltermin: 20.02.2027, Sa. 15:30 Uhr\nBestellphase: 11.-18.01.2027, 10:30 Uhr\nhttps://www.werder.de/tickets/maenner/heimspiele"
   },
   "fristen-start|heim|FSV Mainz 05|2026/27": {
     "venue": "heim",
@@ -1229,7 +1229,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Auswärtsspiel: RB Leipzig\nSpieltermin: 29.-31.01.27\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Auswärtsspiel: RB Leipzig\nSpieltermin: 30.01.2027, Sa. 15:30 Uhr\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-ende|auswaerts|RB Leipzig|2026/27": {
     "venue": "auswaerts",
@@ -1251,7 +1251,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 14.12.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: RB Leipzig\nSpieltermin: 29.-31.01.27\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 14.12.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: RB Leipzig\nSpieltermin: 30.01.2027, Sa. 15:30 Uhr\nBestellphase: 07.-14.12.2026, 10:30 Uhr\nBearbeitungsstand: In Bearbeitung\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-start|auswaerts|FC Augsburg|2026/27": {
     "venue": "auswaerts",
@@ -1273,7 +1273,7 @@
       "-P1D",
       "-PT15M"
     ],
-    "description": "Auswärtsspiel: FC Augsburg\nSpieltermin: 12.-14.02.27\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Auswärtsspiel: FC Augsburg\nSpieltermin: 14.02.2027, So. 15:30 Uhr\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-ende|auswaerts|FC Augsburg|2026/27": {
     "venue": "auswaerts",
@@ -1295,7 +1295,7 @@
       "-P1D",
       "-PT1H"
     ],
-    "description": "Die Bestellphase endet voraussichtlich am 21.12.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: FC Augsburg\nSpieltermin: 12.-14.02.27\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
+    "description": "Die Bestellphase endet voraussichtlich am 21.12.2026, 10:30 Uhr – lieber vorher bestellen!\nAuswärtsspiel: FC Augsburg\nSpieltermin: 14.02.2027, So. 15:30 Uhr\nBestellphase: 14.-21.12.2026, 10:30 Uhr\nBearbeitungsstand: Bestellphase läuft\nhttps://www.werder.de/tickets/maenner/auswaertsspiele"
   },
   "fristen-start|heim|FC Augsburg|2026/27": {
     "venue": "heim",
